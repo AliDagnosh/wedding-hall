@@ -1,0 +1,243 @@
+/* ================= TESTIMONIALS SECTION ================= */
+
+.testimonials {
+    position: relative;
+    padding: 140px 8%;
+    background: #0f0f0f;
+    overflow: hidden;
+}
+
+/* Glow */
+
+.testimonials-glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(140px);
+    opacity: 0.12;
+}
+
+.glow-one {
+    width: 380px;
+    height: 380px;
+    background: gold;
+    top: -120px;
+    right: -120px;
+}
+
+.glow-two {
+    width: 320px;
+    height: 320px;
+    background: white;
+    bottom: -120px;
+    left: -120px;
+}
+
+.testimonials-container {
+    position: relative;
+    z-index: 2;
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* Header */
+
+.testimonials-header {
+    text-align: center;
+    max-width: 850px;
+    margin: auto auto 90px;
+}
+
+.testimonials-subtitle {
+    color: gold;
+    letter-spacing: 2px;
+    font-size: 18px;
+    display: inline-block;
+    margin-bottom: 18px;
+}
+
+.testimonials-title {
+    color: white;
+    font-size: 60px;
+    line-height: 1.3;
+    margin-bottom: 25px;
+    font-weight: 900;
+}
+
+.testimonials-description {
+    color: #bdbdbd;
+    font-size: 18px;
+    line-height: 2;
+}
+
+/* Grid */
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+/* Card */
+
+.testimonial-card {
+    position: relative;
+    padding: 40px 35px;
+    border-radius: 35px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    transition: 0.45s;
+    overflow: hidden;
+}
+
+.testimonial-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(135deg,
+            rgba(255, 215, 0, 0.08),
+            transparent);
+    opacity: 0;
+    transition: 0.45s;
+}
+
+.testimonial-card:hover::before,
+.active-testimonial::before {
+    opacity: 1;
+}
+
+.testimonial-card:hover,
+.active-testimonial {
+    transform: translateY(-12px);
+    border-color: rgba(255, 215, 0, 0.25);
+}
+
+/* Quote */
+
+.quote-icon {
+    width: 75px;
+    height: 75px;
+    border-radius: 22px;
+    background: rgba(255, 215, 0, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 2;
+}
+
+.quote-icon i {
+    color: gold;
+    font-size: 30px;
+}
+
+/* Text */
+
+.testimonial-text {
+    color: #dddddd;
+    line-height: 2;
+    font-size: 17px;
+    margin-bottom: 35px;
+    position: relative;
+    z-index: 2;
+}
+
+/* User */
+
+.testimonial-user {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    position: relative;
+    z-index: 2;
+}
+
+.testimonial-user img {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid rgba(255, 215, 0, 0.25);
+}
+
+.testimonial-user h3 {
+    color: white;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+/* Stars */
+
+.stars {
+    display: flex;
+    gap: 5px;
+}
+
+.stars i {
+    color: gold;
+    font-size: 14px;
+}
+
+/* Responsive */
+
+@media(max-width:1100px) {
+
+    .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .testimonials-title {
+        font-size: 48px;
+    }
+}
+
+@media(max-width:768px) {
+
+    .testimonials {
+        padding: 100px 5%;
+    }
+
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonials-title {
+        font-size: 36px;
+    }
+
+    .testimonial-card {
+        padding: 35px 25px;
+    }
+}
+@media(max-width:500px) {
+    .testimonials {
+        padding: 80px 5%;
+    }
+
+    .testimonial-card {
+        padding: 30px 20px;
+    }
+    .testimonials-title {
+        font-size: 28px;
+    }
+    .testimonials-description {
+        font-size: 16px;
+    }
+    .testimonials-subtitle {
+        font-size: 14px;
+    }
+    .testimonial-user h3 {
+        font-size: 18px;
+    }
+    .testimonial-user img {
+        width: 60px;
+        height: 60px;
+    }
+    .testimonial-text {
+        font-size: 14px;
+    }
+    .quote-icon i {
+        font-size: 24px;
+    }
+}
